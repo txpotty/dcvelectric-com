@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dcvelectric.com/sitemap.xml
